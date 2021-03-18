@@ -1,4 +1,4 @@
-# How we filter country and language
+## How we filter country and language
 ### language (lang.code)
 > we use CLD library for detect the language
 ### country (info.default_country OR contries.combination)
