@@ -1,13 +1,14 @@
 ## How we filter country and language
-### language (lang.code)
+**language (lang.code)**
 > we use CLD library for detect the language
-### country (info.default_country OR contries.combination)
->  we use default country or the list below (combination)
 
-### Combination
+**country (info.default_country OR contries.combination)**
+>  we use default country or the list below (*combination)
+---
+**Combination**
 > Are the list below union together (Multi-country).
 
-### Multi-country,
+**Multi-country,**
 * context 
 
 `Get from keywords list that defined for each country. and supported only channel  Twitter, Instagram and Youtube.`
