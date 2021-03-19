@@ -1,4 +1,28 @@
-Zanroo Desk
+
+## Tagged
+How Zanroo Desk get the data from Facebook Tags
+
+ _Example_
+
+**User** A post  in their own timeline and tag *page B (Zanroo Desk)
+- Get user A post
+    - comment count
+    - total reactions
+- Get some comments
+    - comment from *page B
+- Zanroo Desk can use page B to reply
+
+**Page** C post in their own timeline and tag *page B(Zanroo Desk)
+- Get Page C post
+    - like count
+    - total reactions
+    - share count
+    - comment count
+- Get all comments
+- Zanroo Desk can use page B to reply
+
+
+## Support media type
 
 | Channel | Message type | File type | Size|
 | ------- | ------------ | ---------------- | ---- |
